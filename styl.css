@@ -86,7 +86,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.015em;margi
 /* ---------- kalendarz sadu (element charakterystyczny) ---------- */
 .kalendarz{background:var(--sad);color:#eceee6}
 .kalendarz .tytul{color:#fff}
-.kalendarz .wstep{color:var(--mgla)}
+.kalendarz .wstep,.kontakt .wstep{color:var(--mgla)}
 .miesiace{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-top:44px;
   align-items:end;min-height:190px}
 .mies{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;
@@ -204,3 +204,20 @@ main > section:last-child{min-height:calc(100vh - 75px);display:flex;align-items
   letter-spacing:.02em;text-decoration:none;color:inherit;border:1px solid currentColor;
   border-radius:999px;padding:8px 14px;opacity:.72;transition:opacity .15s}
 .akcja:hover,.akcja:focus-visible{opacity:1}
+
+/* telefon i ekran pionowy: całe zdjęcie nad tekstem */
+@media(max-width:900px),(max-aspect-ratio:5/4){
+  .hero{display:block;min-height:0}
+  .hero .ph{position:relative;inset:auto;height:auto;aspect-ratio:2000/1125}
+  .hero:after{display:none}
+  .hero-tresc{padding-top:30px}
+}
+
+/* mapka dojazdu */
+.mapka-ramka{margin:0}
+.mapka{display:block;width:100%;height:auto}
+.mapka text{font-family:var(--tekst);font-size:23px;fill:#2a2f26;font-weight:700}
+.mapka .duzy{font-family:var(--display,Petrona,serif);font-size:32px;font-weight:600}
+.mapka .woda{fill:#40666f;font-style:italic}
+.mapka-ramka figcaption{margin-top:10px;font-size:.86rem;color:#b9bdb0}
+.owijka dl:has(+ div .mapka-ramka){align-content:start}

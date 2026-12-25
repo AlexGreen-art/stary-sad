@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Petrona:wght@500;600&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://alexgreen-art.github.io/stary-sad/kontakt.html">
-<link rel="stylesheet" href="styl.css?v=7">
+<link rel="stylesheet" href="styl.css?v=11">
 </head>
 <body>
 
@@ -87,21 +87,48 @@
         </div>
         <div>
           <dt>E-mail</dt>
-          <dd><a href="mailto:kontakt@starysad.pl">kontakt@starysad.pl</a></dd>
+          <dd><a href="mailto:kontakt@starysad.example">kontakt@starysad.example</a></dd>
         </div>
         <div>
           <dt>Adres</dt>
           <dd>Wólka Podlesie 14<br>99-400 gmina Łowicz</dd>
         </div>
-        <div>
-          <dt>Współrzędne</dt>
-          <dd>52.0891, 19.9203</dd>
-        </div>
       </dl>
 
       <div>
-        <p>Tu w prawdziwej stronie wchodzi mapa — Google Maps albo OpenStreetMap, wklejona jako ramka. Na GitHub Pages działa bez problemu, bo to zwykły kod do wklejenia.</p>
-        <p>Formularz kontaktowy też jest możliwy, tylko musi go obsłużyć zewnętrzna usługa (np. Formspree). Dla większości siedlisk telefon działa jednak lepiej.</p>
+        <figure class="mapka-ramka">
+        <svg class="mapka" viewBox="0 0 600 560" role="img" aria-labelledby="mapka-t mapka-o" xmlns="http://www.w3.org/2000/svg">
+          <title id="mapka-t">Mapka dojazdu do siedliska Stary Sad</title>
+          <desc id="mapka-o">Z Łowicza drogą na Zduny, przez most na Bzurze. Za mostem pierwsza w prawo, 2 km polną drogą, ostatnie 300 metrów szutrem do domu numer 14.</desc>
+          <rect width="600" height="560" fill="#efeee6"/>
+          <path d="M0 0H600V318C520 300 430 322 330 342S120 420 0 408Z" fill="#dfe3cb"/>
+          <path d="M24 196l84-18M18 222l100-22M30 246l84-18" stroke="#cbd2ae" stroke-width="5" stroke-linecap="round"/>
+          <path d="M-10 412C110 428 210 372 330 346S520 304 610 322" fill="none" stroke="#8fb0b8" stroke-width="24"/>
+          <path d="M540 510L228 254L62 118" fill="none" stroke="#8a8474" stroke-width="20" stroke-linejoin="round"/>
+          <path d="M540 510L228 254L62 118" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+          <path d="M228 254C290 232 330 196 392 172" fill="none" stroke="#b58d52" stroke-width="10"/>
+          <path d="M392 172C420 160 440 152 462 140" fill="none" stroke="#b58d52" stroke-width="10" stroke-dasharray="3 7"/>
+          <path d="M540 510L228 254C290 232 330 196 392 172C420 160 440 152 462 140" fill="none" stroke="#4a3450" stroke-width="4" stroke-dasharray="12 9"/>
+          <path d="M313 350l28-34M341 373l28-34" stroke="#4f4a3f" stroke-width="6" stroke-linecap="round"/>
+          <path d="M36 97l44 9-24 30z" fill="#8a8474"/>
+          <path d="M318 112v-10" stroke="#6b5236" stroke-width="3.0"/><circle cx="318" cy="96" r="11" fill="#7f9440"/><path d="M350 98v-10" stroke="#6b5236" stroke-width="3.0"/><circle cx="350" cy="82" r="11" fill="#7f9440"/><path d="M384 108v-10" stroke="#6b5236" stroke-width="3.0"/><circle cx="384" cy="92" r="11" fill="#7f9440"/><path d="M334 142v-10" stroke="#6b5236" stroke-width="3.0"/><circle cx="334" cy="126" r="11" fill="#7f9440"/><path d="M368 136v-10" stroke="#6b5236" stroke-width="3.0"/><circle cx="368" cy="120" r="11" fill="#7f9440"/><path d="M414 92v-10" stroke="#6b5236" stroke-width="3.0"/><circle cx="414" cy="76" r="11" fill="#7f9440"/><path d="M568 112v-10" stroke="#6b5236" stroke-width="3.0"/><circle cx="568" cy="96" r="11" fill="#7f9440"/>
+          <path d="M452 98h76v40h-76z" fill="#fff" stroke="#4f4a3f" stroke-width="3"/><path d="M442 100l48-36 48 36z" fill="#a8583a" stroke="#4f4a3f" stroke-width="3" stroke-linejoin="round"/><path d="M482 114h16v24h-16z" fill="#33472c"/><path d="M462 110h12v12h-12zM506 110h12v12h-12z" fill="#8fb0b8"/>
+          <path d="M436 150v-10" stroke="#6b5236" stroke-width="2.8"/><circle cx="436" cy="135" r="10" fill="#7f9440"/><circle cx="431" cy="134" r="2.1" fill="#a8432f"/><circle cx="440" cy="130" r="2.1" fill="#a8432f"/><circle cx="441" cy="139" r="2.1" fill="#a8432f"/><path d="M548 152v-10" stroke="#6b5236" stroke-width="2.8"/><circle cx="548" cy="137" r="10" fill="#7f9440"/><circle cx="543" cy="136" r="2.1" fill="#a8432f"/><circle cx="552" cy="132" r="2.1" fill="#a8432f"/><circle cx="553" cy="141" r="2.1" fill="#a8432f"/>
+          <circle cx="540" cy="510" r="13" fill="#4a3450"/><circle cx="228" cy="254" r="10" fill="#4a3450"/>
+          <g class="mapka-tekst">
+            <text x="585" y="40" text-anchor="end" class="duzy">Stary Sad, nr 14</text>
+            <text x="92" y="104">na Zduny</text>
+            <text x="206" y="286" text-anchor="end">za mostem</text><text x="206" y="312" text-anchor="end">w prawo</text>
+            <text x="296" y="252">2 km polną drogą</text><text x="586" y="190" text-anchor="end">300 m szutru</text>
+            <text x="352" y="428" text-anchor="end">most na Bzurze</text>
+            <text x="40" y="452" class="woda">Bzura</text>
+            <text x="512" y="520" text-anchor="end" class="duzy">Łowicz</text>
+            <text x="512" y="546" text-anchor="end">9 km do siedliska</text>
+          </g>
+          <path d="M44 530v-36M34 506l10-14 10 14" fill="none" stroke="#4f4a3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="62" y="526" class="mapka-pn">N</text>
+        </svg>
+          <figcaption>Mapka poglądowa, bez skali.</figcaption>
+        </figure>
         <div class="przyciski">
           <a class="btn btn-glowny" href="pokoje.html">Zobacz pokoje i ceny</a>
         </div>
@@ -114,7 +141,7 @@
 
 <footer class="owijka stopka">
   <span>Stary Sad · Wólka Podlesie 14 · <a href="tel:+48501234567">501 234 567</a></span>
-  <span>Strona demonstracyjna. Miejsce, ceny i osoby są zmyślone.</span>
+  <span>Strona demonstracyjna. Miejsce, ceny i osoby są zmyślone. © 2026 AlexGreen-Art</span>
 </footer>
 
 <script src="skrypt.js"></script>
